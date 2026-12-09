@@ -9,7 +9,7 @@
 - Los goles de la definición por penales no se suman al marcador. La serie del playoff ante O'Higgins figura como 1-0 y 0-1, con `penales` igual a `4-3`.
 - La final figura como `Neutral`: se jugó a partido único en Barranquilla. La ficha de CONMEBOL presenta a Atlético Mineiro como local.
 - Boca llegó al playoff como tercero del Grupo D de la Copa Libertadores 2026.
-- Las columnas de xG, remates y posesión del CSV público están reservadas. Para el carrusel, las métricas se cruzaron por `partido` desde un archivo local.
+- El primer carrusel usó métricas locales de OrcaScore. La carga posterior del CSV se documenta en [FotMob y Sofascore por partido](#fotmob-y-sofascore-por-partido).
 
 ## Copias de las fuentes
 
@@ -59,7 +59,6 @@ El artículo de CONMEBOL es anterior a la final. Las fichas oficiales publican e
 
 ## Datos con fuente única
 
-- Minutos de los goles de los partidos 3 a 6. CONMEBOL publica los goleadores pero no los minutos. En los partidos 5 y 6, el 0-0 del primer tiempo es coherente con los minutos registrados.
 - Estadios y ciudades. Provienen de Wikipedia y no se cotejaron con un control automático. El artículo de CONMEBOL confirma que la vuelta de octavos ante Deportivo Recoleta se jugó en Asunción.
 
 ## Métricas del carrusel
@@ -85,3 +84,45 @@ Las fichas se emparejaron con el CSV por fase, rival y marcador. La fecha del CS
 ## Controles pendientes
 
 - Consultar el Manual de Clubes de CONMEBOL 2026 para documentar el formato del torneo.
+
+## FotMob y Sofascore por partido
+
+Los valores corresponden al partido completo. Cada fuente de xG o remates se aplica a las dos columnas de esa métrica. La posesión es el porcentaje de Boca. Una fuente vacía en la tabla indica que tampoco se verificó un valor para el CSV.
+
+| Partido | xG a favor y en contra | Remates totales a favor y en contra | Posesión de Boca |
+|---|---|---|---|
+| 1. O'Higgins, ida | | | |
+| 2. O'Higgins, vuelta | [Sofascore, crónica](https://www.sofascore.com/es/news/boca-juniors-avanza-por-penales-tras-el-1-0-de-ohiggins-en-rancagua) | [FotMob](https://www.fotmob.com/en-GB/matches/ohiggins-vs-boca-juniors/27t77z) | FotMob |
+| 3. Deportivo Recoleta, ida | | | |
+| 4. Deportivo Recoleta, vuelta | | [FotMob](https://www.fotmob.com/es/matches/boca-juniors-vs-recoleta/d6xko34w) | FotMob |
+| 5. São Paulo, ida | | | |
+| 6. São Paulo, vuelta | | [FotMob](https://www.fotmob.com/es-419/matches/boca-juniors-vs-sao-paulo/3fc82w) | FotMob |
+| 7. Vasco da Gama, ida | | [Sofascore, crónica](https://www.sofascore.com/news/vasco-da-gama-hold-boca-1-0-in-sudamericana-semi) | Sofascore |
+| 8. Vasco da Gama, vuelta | | [FotMob](https://www.fotmob.com/es-419/matches/boca-juniors-vs-vasco-da-gama/3fbsdh) | FotMob |
+| 9. Atlético Mineiro, final | [Sofascore, crónica](https://www.sofascore.com/news/boca-juniors-win-sudamericana-final-2-0-over-atletico-mineiro) | [FotMob](https://www.fotmob.com/en-GB/matches/boca-juniors-vs-atletico-mg/3fa1k3) | FotMob |
+
+`avanza` indica quién ganó el cruce y en la final identifica al campeón. En el playoff, Boca ganó 1-0 la ida y perdió 0-1 la vuelta. Con el global 1-1, avanzó 4-3 por penales. Por eso las dos filas indican `Boca` y la tanda figura en `penales` en la vuelta. [Recorrido oficial de la AFA](https://www.afa.com.ar/es/posts/boca-se-corono-campeon-de-la-conmebol-sudamericana)
+
+## Cotejo de resultados, goleadores y minutos
+
+Se revisaron los nueve marcadores y cada gol con CONMEBOL como fuente principal y ESPN como segunda fuente. La columna `fuente_resultado` registra la fuente principal. La carga original se hizo a partir de la revisión de Wikipedia indicada en este documento.
+
+| Partido | CONMEBOL | ESPN |
+|---|---|---|
+| 1. O'Higgins, ida | [Ficha](https://gol.conmebol.com/es/fixture/view/1536) y [crónica](https://gol.conmebol.com/sudamericana/es/news/boca-ohiggins-conmebol-sudamericana-merentiel-paredes) | [Resumen](https://www.youtube.com/watch?v=Ail3KjtlsKQ) |
+| 2. O'Higgins, vuelta | [Ficha](https://gol.conmebol.com/sudamericana/es/fixture/view/1512) y [crónica](https://gol.conmebol.com/sudamericana/es/news/boca-cayo-en-chile-pero-clasifico-por-penales-octavos-de-final) | [Ficha](https://www.espn.com.co/futbol/partido/_/juegoId/401874164/boca-juniors-ohiggins) |
+| 3. Deportivo Recoleta, ida | [Ficha](https://gol.conmebol.com/es/fixture/view/1563) | [Resumen](https://www.youtube.com/watch?v=fVWgn_VTaO8) |
+| 4. Deportivo Recoleta, vuelta | [Crónica](https://gol.conmebol.com/sudamericana/es/news/noche-completa-boca-goleo-en-paraguay-y-clasifico-los-cuartos-de-final) y [resumen de goles](https://www.youtube.com/watch?v=13Dp4MZZkpg) | [Resumen](https://www.youtube.com/watch?v=xIi-mAZ3-vA) |
+| 5. São Paulo, ida | [Ficha](https://gol.conmebol.com/es/fixture/view/1685) | [Resumen](https://www.youtube.com/watch?v=kv5x3uZeWr4) |
+| 6. São Paulo, vuelta | [Ficha](https://gol.conmebol.com/es/fixture/view/1686) y [crónica](https://gol.conmebol.com/sudamericana/es/news/boca-se-hizo-fuerte-en-brasil-y-alcanzo-las-semifinales-de-la-conmebol-sudamericana) | [Resumen](https://www.youtube.com/watch?v=693gSX80tkg) |
+| 7. Vasco da Gama, ida | [Ficha](https://gol.conmebol.com/es/fixture/view/1725) y [repaso de Boca](https://gol.conmebol.com/sudamericana/en/news/boca-juniors-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) | [Resumen](https://www.youtube.com/watch?v=SHyy1D4Dn0E) |
+| 8. Vasco da Gama, vuelta | [Ficha](https://gol.conmebol.com/es/fixture/view/1719) y [repaso de Boca](https://gol.conmebol.com/sudamericana/en/news/boca-juniors-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) | [Resumen](https://www.youtube.com/watch?v=EaTv1fsfWsg) |
+| 9. Atlético Mineiro, final | [Ficha](https://gol.conmebol.com/es/fixture/view/1727) y [crónica](https://gol.conmebol.com/sudamericana/en/news/boca-juniors-beat-mineiro-become-conmebol-sudamericana-champions) | [Resumen](https://www.youtube.com/watch?v=1azwV9RZ0gs) |
+
+| Partido y gol | Diferencia entre publicaciones | Minuto registrado |
+|---|---|---|
+| 4. Merentiel ante Recoleta | La crónica indica 6′ del segundo tiempo. El video oficial y ESPN coinciden en 52′. | 52′ |
+| 7. Adson ante Boca | La [descripción del video oficial](https://www.youtube.com/watch?v=_h3TN16mJr4) indica 24′. El repaso de CONMEBOL y ESPN coinciden en 25′. | 25′ |
+| 9. Ascacíbar ante Mineiro | El relato sitúa el gol unos tres minutos después de la anulación al 12′. Los datos de la misma crónica y ESPN coinciden en 16′. | 16′ |
+
+La introducción de la crónica de la final menciona seis tantos de Merentiel y cuatro de Ascacíbar. El apartado estadístico de la misma publicación y el recuento gol por gol de los nueve partidos dan cinco y tres, respectivamente. [Crónica de CONMEBOL](https://gol.conmebol.com/sudamericana/en/news/boca-juniors-beat-mineiro-become-conmebol-sudamericana-champions)
