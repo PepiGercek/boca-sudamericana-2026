@@ -1,0 +1,10 @@
+﻿partido,fase,ida_vuelta,fecha,rival,condicion,estadio,ciudad,gf,gc,resultado,penales,goleadores_boca,goleadores_rival,xg_favor,xg_contra,remates_favor,remates_contra,posesion_boca,fuente_resultado
+1,Playoff,Ida,2026-07-23,O'Higgins,Local,La Bombonera,Buenos Aires,1,0,G,,Merentiel 44',,,,,,,Wikipedia 2026 Copa Sudamericana final stages
+2,Playoff,Vuelta,2026-07-30,O'Higgins,Visitante,Estadio El Teniente,Rancagua,0,1,P,4-3,,González 72',,,,,,Wikipedia 2026 Copa Sudamericana final stages
+3,Octavos,Ida,2026-08-11,Deportivo Recoleta,Local,Estadio Tomás Adolfo Ducó,Buenos Aires,3,1,G,,Ascacíbar 49'; Delgado 51'; Flores 62',Ríos 5',,,,,,Wikipedia 2026 Copa Sudamericana final stages
+4,Octavos,Vuelta,2026-08-18,Deportivo Recoleta,Visitante,Estadio Defensores del Chaco,Asunción,4,0,G,,Ascacíbar 30'; Villa 43'; Merentiel 52'; Velasco 77',,,,,,,Wikipedia 2026 Copa Sudamericana final stages
+5,Cuartos,Ida,2026-09-08,São Paulo,Local,La Bombonera,Buenos Aires,1,0,G,,Merentiel 52',,,,,,,Wikipedia 2026 Copa Sudamericana final stages
+6,Cuartos,Vuelta,2026-09-15,São Paulo,Visitante,Estádio do Morumbi,São Paulo,1,1,E,,Lozano 60',Duarte 89',,,,,,Wikipedia 2026 Copa Sudamericana final stages
+7,Semifinal,Ida,2026-10-13,Vasco da Gama,Local,La Bombonera,Buenos Aires,0,1,P,,,Adson 25',,,,,,Wikipedia 2026 Copa Sudamericana final stages
+8,Semifinal,Vuelta,2026-10-20,Vasco da Gama,Visitante,Estádio do Maracanã,Río de Janeiro,3,1,G,,Di Lollo 4'; Merentiel 34'; Paredes 88',Rodríguez 66',,,,,,Wikipedia 2026 Copa Sudamericana final stages
+9,Final,Única,2026-11-21,Atlético Mineiro,Neutral,Estadio Metropolitano Roberto Meléndez,Barranquilla,2,0,G,,Ascacíbar 16'; Merentiel 48',,,,,,,Wikipedia 2026 Copa Sudamericana final stages
