@@ -9,7 +9,7 @@
 - Los goles de la definición por penales no se suman al marcador. La serie del playoff ante O'Higgins figura como 1-0 y 0-1, con `penales` igual a `4-3`.
 - La final figura como `Neutral`: se jugó a partido único en Barranquilla. La ficha de CONMEBOL presenta a Atlético Mineiro como local.
 - Boca llegó al playoff como tercero del Grupo D de la Copa Libertadores 2026.
-- Las columnas `xg_favor`, `xg_contra`, `remates_favor`, `remates_contra` y `posesion_boca` están vacías. Se completarán a mano con un único proveedor para los 9 partidos, porque los modelos de xG y los criterios de conteo de remates difieren entre proveedores.
+- Las columnas de xG, remates y posesión del CSV público están reservadas. Para el carrusel, las métricas se cruzaron por `partido` desde un archivo local.
 
 ## Copias de las fuentes
 
@@ -62,7 +62,26 @@ El artículo de CONMEBOL es anterior a la final. Las fichas oficiales publican e
 - Minutos de los goles de los partidos 3 a 6. CONMEBOL publica los goleadores pero no los minutos. En los partidos 5 y 6, el 0-0 del primer tiempo es coherente con los minutos registrados.
 - Estadios y ciudades. Provienen de Wikipedia y no se cotejaron con un control automático. El artículo de CONMEBOL confirma que la vuelta de octavos ante Deportivo Recoleta se jugó en Asunción.
 
+## Métricas del carrusel
+
+Las cifras de xG, remates totales y posesión de los nueve partidos se consultaron en OrcaScore el 8 de diciembre de 2026. OrcaScore informa que los datos de fútbol provienen de proveedores externos. [Condiciones de uso de OrcaScore](https://orcascore.com/es/legal/terms)
+
+Se transcribió el xG y el total de remates de cada equipo, además del porcentaje de posesión de Boca. El balance suma los valores de xG y remates de los nueve partidos. La posesión media usa un promedio simple por partido.
+
+Las fichas se emparejaron con el CSV por fase, rival y marcador. La fecha del CSV corresponde al día local del partido.
+
+| Partido en el CSV | Ficha de OrcaScore |
+|---|---|
+| 1 | [O'Higgins, ida](https://orcascore.com/en/match/boca-juniors-ohiggins-2026-07-24) |
+| 2 | [O'Higgins, vuelta](https://orcascore.com/es/partido/ohiggins-boca-juniors-2026-07-31) |
+| 3 | [Deportivo Recoleta, ida](https://orcascore.com/en/match/boca-juniors-recoleta-fc-2026-08-12) |
+| 4 | [Deportivo Recoleta, vuelta](https://orcascore.com/en/match/recoleta-fc-boca-juniors-2026-08-19) |
+| 5 | [São Paulo, ida](https://orcascore.com/en/match/boca-juniors-sao-paulo-2026-09-09) |
+| 6 | [São Paulo, vuelta](https://orcascore.com/en/match/sao-paulo-boca-juniors-2026-09-16) |
+| 7 | [Vasco da Gama, ida](https://orcascore.com/en/match/boca-juniors-vasco-da-gama-2026-10-14) |
+| 8 | [Vasco da Gama, vuelta](https://orcascore.com/en/match/vasco-da-gama-boca-juniors-2026-10-21) |
+| 9 | [Atlético Mineiro, final](https://orcascore.com/en/match/atletico-mineiro-boca-juniors-2026-11-22) |
+
 ## Controles pendientes
 
-- Elegir el proveedor de xG, remates y posesión, revisar sus términos de uso y documentar la carga manual.
 - Consultar el Manual de Clubes de CONMEBOL 2026 para documentar el formato del torneo.

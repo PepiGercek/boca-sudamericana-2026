@@ -9,7 +9,7 @@ Este proyecto reúne los datos y el código de análisis de los nueve partidos d
 - [Código de análisis](src/conmebol_analytics/)
 - [Pruebas](tests/)
 
-Los goles esperados (xG), los remates y la posesión están pendientes de incorporar.
+El carrusel también analiza goles esperados (xG), remates totales y posesión. Las fichas de los nueve partidos y el método de cálculo están en la [documentación de fuentes](docs/fuentes.md#métricas-del-carrusel).
 
 ## Pruebas locales
 
