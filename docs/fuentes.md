@@ -9,7 +9,7 @@
 - Los goles de la definición por penales no se suman al marcador. La serie del playoff ante O'Higgins figura como 1-0 y 0-1, con `penales` igual a `4-3`.
 - La final figura como `Neutral`: se jugó a partido único en Barranquilla. La ficha de CONMEBOL presenta a Atlético Mineiro como local.
 - Boca llegó al playoff como tercero del Grupo D de la Copa Libertadores 2026.
-- El primer carrusel usó métricas locales de OrcaScore. La carga posterior del CSV se documenta en [FotMob y Sofascore por partido](#fotmob-y-sofascore-por-partido).
+- El CSV vigente usa [OrcaScore para los nueve partidos](#orcascore-en-el-csv-vigente). [FotMob y Sofascore por partido](#fotmob-y-sofascore-por-partido) documenta la carga previa.
 
 ## Copias de las fuentes
 
@@ -63,7 +63,9 @@ El artículo de CONMEBOL es anterior a la final. Las fichas oficiales publican e
 
 ## Métricas del carrusel
 
-Las cifras de xG, remates totales y posesión de los nueve partidos se consultaron en OrcaScore el 8 de diciembre de 2026. OrcaScore informa que los datos de fútbol provienen de proveedores externos. [Condiciones de uso de OrcaScore](https://orcascore.com/es/legal/terms)
+### OrcaScore en el CSV vigente
+
+Las cinco columnas de xG, remates totales y posesión del CSV utilizan OrcaScore para los nueve partidos. La tabla de esta sección enlaza la ficha de origen de cada fila. La posesión por condición se calcula como promedio simple por partido. OrcaScore informa que los datos de fútbol provienen de proveedores externos. [Condiciones de uso de OrcaScore](https://orcascore.com/es/legal/terms)
 
 Se transcribió el xG y el total de remates de cada equipo, además del porcentaje de posesión de Boca. El balance suma los valores de xG y remates de los nueve partidos. La posesión media usa un promedio simple por partido.
 
@@ -86,6 +88,8 @@ Las fichas se emparejaron con el CSV por fase, rival y marcador. La fecha del CS
 - Consultar el Manual de Clubes de CONMEBOL 2026 para documentar el formato del torneo.
 
 ## FotMob y Sofascore por partido
+
+Esta sección documenta la versión previa de las métricas del CSV.
 
 Los valores corresponden al partido completo. Cada fuente de xG o remates se aplica a las dos columnas de esa métrica. La posesión es el porcentaje de Boca. Una fuente vacía en la tabla indica que tampoco se verificó un valor para el CSV.
 

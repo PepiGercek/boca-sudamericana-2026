@@ -48,21 +48,22 @@ Merentiel marcó en **cinco de los nueve partidos**, uno por fase. El recorrido 
 
 ## Remates, posesión y goles esperados
 
-En sus cuatro partidos de visitante, Boca acumuló **47 remates a favor y 53 en contra** y promedió **43,8 % de posesión**. De local, hay datos de remates y posesión para un partido, la ida ante Vasco. Boca registró 18 remates a favor, 9 en contra y 61 % de posesión.
+**Boca generó más xG y remató más de local, pero marcó más goles de visitante.**
 
-El xG está disponible en dos partidos. Los marcadores y las métricas se muestran desde la perspectiva de Boca.
+| Condición | PJ | Goles a favor–en contra | xG a favor–en contra | Remates a favor–en contra | Posesión media |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Local | 4 | 5–2 | 8,69–2,14 | 83–33 | 62,0 % |
+| Visitante | 4 | 8–3 | 4,89–3,53 | 47–53 | 43,0 % |
+| Neutral | 1 | 2–0 | 2,83–0,41 | 16–9 | 57,0 % |
 
-| Partido | Condición | Marcador | xG a favor | xG en contra |
-| --- | --- | ---: | ---: | ---: |
-| O’Higgins, vuelta | Visitante | 0–1 | 0,83 | 1,01 |
-| Atlético Mineiro, final | Neutral | 2–0 | 2,60 | 0,39 |
+Boca registró **16,41 xG a favor y 6,08 en contra**. Generó más xG que el rival en **6 de los nueve partidos**.
 
-Las celdas sin datos verificados quedan vacías. [Cobertura por partido y fuentes de cada métrica](docs/fuentes.md)
+Los goles, el xG y los remates se suman por condición. La posesión es el promedio simple por partido. Las cinco métricas provienen de OrcaScore. [Fichas de los nueve partidos](docs/fuentes.md#orcascore-en-el-csv-vigente)
 
 ## Explorá el proyecto
 
 - Consultá fechas, localías, marcadores y goleadores. [CSV de la campaña](data/processed/boca_sudamericana_2026.csv)
-- Revisá el cotejo con CONMEBOL y ESPN y las fichas de FotMob y Sofascore. [Fuentes y trazabilidad](docs/fuentes.md)
+- Revisá el cotejo con CONMEBOL y ESPN y las fichas de OrcaScore. [Fuentes y trazabilidad](docs/fuentes.md)
 - Revisá la lectura del CSV y la validación de resultados. [Código de análisis](src/conmebol_analytics/) · [Pruebas](tests/)
 - Explorá las nueve fichas, el análisis de goles esperados y los goleadores. [Notebook de análisis](notebooks/analisis_sudamericana.ipynb)
 - Compará las ocasiones y los goles en los partidos con cobertura. [xG por partido](reports/xg_por_partido.png) · [Goles vs. xG](reports/goles_vs_xg_por_partido.png)
